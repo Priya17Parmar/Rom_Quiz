@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Love Quiz 💗</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="hearts-background"></div>
+
+    <!-- Welcome Page -->
+    <div class="welcome-container" id="welcomePage">
+        <div class="quiz-card">
+
+            <div class="heart-icon">♡</div>
+
+            <p class="small-heading">A LITTLE LOVE QUIZ</p>
+
+            <h1>Let's See How Well<br>You Know Me ♡</h1>
+
+            <p class="description">
+                Ready for a little challenge?
+                Let's find out how much you really know about me!
+            </p>
+
+            <button class="start-btn" onclick="startQuiz()">
+                Start Quiz ♡
+            </button>
+
+            <p class="bottom-text">Made with love ♡</p>
+
+        </div>
+    </div>
+
+    <!-- Quiz Page -->
+    <div class="quiz-container hidden" id="quizPage">
+        <div class="quiz-card">
+
+            <p class="small-heading">A LITTLE LOVE QUIZ ♡</p>
+
+            <div class="quiz-top">
+                <span id="questionNumber">QUESTION 1 / 10</span>
+                <span id="progressPercent">10%</span>
+            </div>
+
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+
+            <div class="question-icon">♡</div>
+
+            <h2 id="questionText">Question goes here?</h2>
+
+            <div class="options-container" id="optionsContainer"></div>
+
+            <button class="next-btn" id="nextBtn" onclick="nextQuestion()" disabled>
+                Next ♡
+            </button>
+
+            <p class="bottom-text">Choose carefully! ♡</p>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
